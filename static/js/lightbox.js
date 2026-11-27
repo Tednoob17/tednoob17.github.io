@@ -8,7 +8,7 @@
     // (posts, book reviews) form one group.
     const groups = new Map();
     document.querySelectorAll(".content__body img, article img").forEach(function (img) {
-      if (img.closest(".aside, .page__aside")) return;
+      if (img.closest(".aside, .page__aside") || img.hasAttribute("data-no-lightbox")) return;
       const grid = img.closest(".art-grid");
       const key = grid || document;
       if (!groups.has(key)) groups.set(key, []);

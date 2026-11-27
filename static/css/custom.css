@@ -66,8 +66,14 @@
 
 .art-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 40rem) {
+  .art-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .content__body.art-grid > * {

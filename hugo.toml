@@ -44,6 +44,7 @@ theme = 'risotto'
     title = "Tedsig42"
     description = "Another infosec enthusiast blog"
     logo_image = "/images/gif/ed.gif"
+    email = "ted.sig42@tutamail.com"
 
   [params.theme]
     palette = "material"
@@ -61,11 +62,13 @@ theme = 'risotto'
   [[params.socialLinks]]
     title = "Instagram"
     url = "https://instagram.com/tedsig_art"
+    handle = "@tedsig_art"
     icon = "fab fa-instagram"
     
   [[params.socialLinks]]
     title = "LinkedIn"
     url = "https://linkedin.com/in/ted-kouhouenou"
+    handle = "Ted Kouhouenou"
     icon = "fab fa-linkedin"
 
 [taxonomies]
