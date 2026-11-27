@@ -5,6 +5,7 @@ date: 2026-02-18
 
 
 # Awards
+- **Phrack Issue #73** -- [Publication: "Security is Failure: Every Patch is a Guess"](https://phrack.org/issues/73/security-is-failure-every-patch-is-a-guess_md#article)
 - **07/2026** -- [Publication inside Pagedout Magazine Issue 09](https://pagedout.institute/download/PagedOut_009.pdf)
 - **08/2023** -- [Hackerlab 2023 and Best Final Writeups](https://github.com/Tednoob17/Final-HackerLab2023): 9th/20 teams and 1st for writeups (ASIN)
 

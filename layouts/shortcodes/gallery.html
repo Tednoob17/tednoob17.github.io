@@ -12,17 +12,19 @@
       {{- $summary := $content -}}
       {{- if fileExists $txtPath -}}
         {{- $content = readFile $txtPath -}}
-        {{- $authorMatches := findRE "@[A-Za-z0-9_.-]+" $content -}}
+        {{- $authorMatches := findRE "@[A-Za-z0-9_.]+" $content -}}
         {{- $titleMatches := findRE "(?m)^#\\s+.+$" $content -}}
         {{- $title := "" -}}
         {{- if gt (len $titleMatches) 0 -}}
           {{- $title = replaceRE "^#\\s+" "" (index $titleMatches 0) -}}
         {{- end -}}
         {{- if gt (len $authorMatches) 0 -}}
+          {{- $handle := strings.TrimRight "." (strings.TrimPrefix "@" (index $authorMatches 0)) -}}
+          {{- $author := printf `<a class="art-handle" href="https://www.instagram.com/%s/" target="_blank" rel="noopener noreferrer">@%s</a>` $handle (replace $handle "_" "\\_") -}}
           {{- if $title -}}
-            {{- $summary = printf "**%s**\n\n%s" $title (index $authorMatches 0) -}}
+            {{- $summary = printf "**%s**\n\n%s" $title $author -}}
           {{- else -}}
-            {{- $summary = index $authorMatches 0 -}}
+            {{- $summary = $author -}}
           {{- end -}}
         {{- else -}}
           {{- if $title -}}
@@ -33,7 +35,7 @@
         {{- end -}}
       {{- end -}}
       <div class="art-tile">
-        <img class="gallery-img" src="{{ printf "images/art/%s/%s" $folder .Name | absURL }}" alt="{{ .Name }}" loading="lazy" decoding="async" data-desc-url="{{ printf "images/art/%s/%s.txt" $folder $base | absURL }}" data-filename="{{ $base }}">
+        <img class="gallery-img" src="{{ printf "images/art/%s/%s" $folder .Name | absURL }}" alt="{{ $base }}" loading="lazy" decoding="async" data-desc-url="{{ printf "images/art/%s/%s.txt" $folder $base | absURL }}" data-filename="{{ $base }}">
         <div class="art-desc">{{ $summary | markdownify }}</div>
         <div class="art-desc-source" hidden>{{ $content }}</div>
       </div>
