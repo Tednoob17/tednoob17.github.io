@@ -24,6 +24,6 @@ On my blog [tednoob17.github.io](https://tednoob17.github.io/), I share CTF writ
 
 **Currently self-employed, but open to new opportunities.**
 
-PDF Resume here: [English](/assets/ted-kouhouenou-tedsig42.pdf)
+PDF Resume here: [resume](/assets/ted-kouhouenou-tedsig42.pdf)
 
 My [YouTube Channel](https://www.youtube.com/@Tedsig42)
