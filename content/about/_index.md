@@ -16,14 +16,14 @@ From time to time, I contribute to **open source** projects such as [Google ADK]
 
 I also build [Daedalus](https://github.com/Encapsul/daedalus) and [Erebus](https://github.com/Encapsul/erebus) at [Encapsul](https://github.com/Encapsul).
 
-My writing has been published in [Phrack #73](https://phrack.org/issues/73/security-is-failure-every-patch-is-a-guess_md#article) and [Paged Out! #09](https://pagedout.institute/download/PagedOut_009.pdf).
+My writing has been published in [Phrack #73](https://phrack.org/issues/73/security-is-failure-every-patch-is-a-guess_md#article) and [Paged Out! #09](https://pagedout.institute/download/PagedOut_009.pdf#page=85).
 
 I also play CTF, collaborating with the [@TheBugsReapers](https://thebugsreapers.com) **vulnerability researcher/bug hunter team**.
 
-On my blog [tedsig42.re](https://tednoob17.github.io/), I share CTF writeups, research projects, and more.
+On my blog [tednoob17.github.io](https://tednoob17.github.io/), I share CTF writeups, research projects, and more.
 
 **Currently self-employed, but open to new opportunities.**
 
-PDF Resume here: [English](/assets/Tedsig42-CV.pdf)
+PDF Resume here: [English](/assets/ted-kouhouenou-tedsig42.pdf)
 
 My [YouTube Channel](https://www.youtube.com/@Tedsig42)

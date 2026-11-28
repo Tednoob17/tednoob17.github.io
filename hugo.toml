@@ -61,8 +61,8 @@ theme = 'risotto'
 
   [[params.socialLinks]]
     title = "Instagram"
-    url = "https://instagram.com/tedsig_art"
-    handle = "@tedsig_art"
+    url = "https://instagram.com/tedsig_42"
+    handle = "@tedsig_42"
     icon = "fab fa-instagram"
     
   [[params.socialLinks]]

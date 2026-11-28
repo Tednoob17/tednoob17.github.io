@@ -18,7 +18,7 @@ My primary GPG fingerprint is `8E00 82D2 0CD9 F1B0 2D5A  4EFF 7668 B092 32AC 902
 
 *   [Twitter](https://twitter.com/Tedsig42)
 *   [GitHub](https://github.com/Tednoob17)
-*   [Instagram](https://instagram.com/tedsig_art)
+*   [Instagram](https://instagram.com/tedsig_42)
 *   [LinkedIn](https://linkedin.com/in/ted-kouhouenou)
 
 
