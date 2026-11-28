@@ -222,12 +222,26 @@ title: "42"
     const images = container.querySelectorAll('img[src]');
     images.forEach(img => {
       const src = img.getAttribute('src');
+
+      // GitHub wraps every README image in a link to the image file itself.
+      // Drop that wrapper so a click opens the lightbox instead of GitHub.
+      const wrapper = img.closest('a');
+      if (wrapper && container.contains(wrapper) && wrapper.querySelectorAll('img').length === 1) {
+        const href = wrapper.getAttribute('href') || '';
+        const sameFile = normalizeRepoPath(href) === normalizeRepoPath(src || '');
+        if (sameFile && wrapper.textContent.trim() === '') {
+          wrapper.replaceWith(img);
+        }
+      }
+
       if (isRelativeLink(src)) {
         img.src = buildRawUrl(normalizeRepoPath(src));
       }
 
-      img.style.cursor = 'pointer';
-      img.addEventListener('click', function() {
+      img.style.cursor = 'zoom-in';
+      img.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
         openLightbox(this.src);
       });
     });
